@@ -36,6 +36,21 @@ The simulation listing includes the following information:
 Once the simulation has created apartment listing generate initial agents to habitat the apartments, at this state the microsimulation is static. each agent will receive the following attributes:
 ![Initial Agent Dataset](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Data/wiki/initalAgentsSample.png?raw=true)
 [Example of Initial Agent Listing](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Data/wiki/apartment_listings_simulation_generated.xlsx)
+The Agent listing includes the following attributes:
+* 'agentID' - Unique Identification number of the agent
+* 'previous_agentID' - Previous Agent who lived in the apartment (for back-tracking purposes)
+* 'tenant_cycle' -  Number of Agents who lived in this specific apartment
+* 'comment 1' - Individual Comment 1
+* 'comment 2' - Individual Comment 2
+* 'current_year' - represents a specific year analysis
+* 'current_age' -  the age of the specific selected year
+* 'income' -  Agents income for a specific year
+* 'move_in' -  the date which the agent moved in
+* 'move_out' - the date which the agent boded out
+* 'birth_date' - agent birth date
+* 'death_date' - agent death date
+* 'death_age' -  agent dead age
+* 'entrance_age' - Entrance age
 
 ## Step 3 - Background Simulation for Non Wire Buildings - Agents creation and running time-series simulation from 1976-2070 updating market rate every year and agent listings every Year (this does not include WIRE)
 ### Step 3.1 Run from 1976 Till 2070 in All the buildings that are NOT Wire

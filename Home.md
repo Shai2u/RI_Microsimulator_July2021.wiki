@@ -29,4 +29,5 @@ The simulation listing includes the following information:
 * 'annual_rent' - Cost of Annual Rent per year (in $)
 * 'annual_return_mortgage' - Cost of Annual Mortgage Return (in $)
 * 'annual_common_charges' - Cost of Annual common charges (in $)
+[Example file of the generated apartment Listing](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Data/wiki/apartment_listings_simulation_generated.xlsx?raw=true)
 ![Apartment Listing generated in Using Pandas functions](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Data/wiki/apartment_listing.png?raw=true)

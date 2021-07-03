@@ -54,4 +54,11 @@ The Agent listing includes the following attributes:
 
 ## Step 3 - Background Simulation for Non Wire Buildings - Agents creation and running time-series simulation from 1976-2070 updating market rate every year and agent listings every Year (this does not include WIRE)
 ### Step 3.1 Run from 1976 Till 2070 in All the buildings that are NOT Wire
-#### Step 3.1.1
+####    Step 3.1.1 Select All the agents for specific year for Non WIRE Buildings
+####    Step 3.1.2 Update Rental Prices for current Year
+####    Step 3.1.3 Remove agents who died
+####    Step 3.1.4 If Rental burden is beyond 30% of Annual income Mark agent as rental burden and remove him
+####    Step 3.1.4 If Overall Burden is beyond 43% of annual income  Mark agent as overall burden and remove him
+####    Step 3.1.5 Get listing of available apartments
+####    Step 3.1.6 Generate Agents based on the attributes available apartments.
+####    Step 3.1.7 If the agent moves into a Condo set his minimum based on his Mortgage return 

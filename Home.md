@@ -31,3 +31,5 @@ The simulation listing includes the following information:
 * 'annual_common_charges' - Cost of Annual common charges (in $)
 [Example file of the generated apartment Listing](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Data/wiki/apartment_listings_simulation_generated.xlsx?raw=true)
 ![Apartment Listing generated in Using Pandas functions](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Data/wiki/apartment_listing.png?raw=true)
+
+## Step 2 - Background Simulation for Non Wire Buildings - Agents creation and running time-series simulation from 1976-2070 updating market rate every year and agent listings every Year (this does not include WIRE)

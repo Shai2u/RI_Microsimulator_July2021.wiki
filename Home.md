@@ -7,3 +7,25 @@
 1. [Apartment Distribution](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Simulation/wire_apt_rooms_dist_28_9.xlsx?raw=true) - This file holds the WIRE buildings income group/rooms distributions
 2. [Building Events](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Simulation/building_event_dec_21.xlsx?raw=true) - This file holds the WIRE Time occurrences in our case the beginning of the privatisation
 3. [Wire Buildings (Geographic file)](https://github.com/Shai2u/RI_Microsimulator_July2021/blob/main/Simulation/json/bldgs_nov_16_2050.geojson) - a GIS file that contains the polygons of the buildings as well as physical information (floors, heights) as well as Year built and number of apartments as well as the group complex
+
+## Step 1 - Generating Apartment Listing
+Once the simulation receives The inputs the simulation then generates individual apartment listings.
+The simulation listing includes the following information:
+'ap_index' - Number of the door
+'bld_key' - Building Key Identifier
+'address_door'  - Building Identifier and door number
+'Building Name' - Name of the building 
+'built_year' - The year which the building was built
+'affordable_living' - True or False if the apartment is considered affordable
+'elderly_lving' - True or False if the apartment is designated for elderly
+'Group' - Building group see explanation in [Simulation Dictionary](https://github.com/Shai2u/RI_Microsimulator_July2021/wiki/Dictionary)
+'Rental_Units' - True or False if the apartment is rental building
+'rentalType' - Rental Type if it's Type A, B, or C, this helps to define what kind of tenants the rental can host
+'ApartmentType' -  Rental, Co-Op, or Condos
+'annual_utilities' - Cost of Utilities (Const 3000$)
+'Ap_sq_feet_size' - Apartment Size in Sq Feet
+'Ap_number_of_rooms' - Number of rooms in the apartment
+'protected' - True or False if the apartment is protected or not
+'annual_rent' - Cost of Annual Rent per year (in $)
+'annual_return_mortgage' - Cost of Annual Mortgage Return (in $)
+'annual_common_charges' - Cost of Annual common charges (in $)
